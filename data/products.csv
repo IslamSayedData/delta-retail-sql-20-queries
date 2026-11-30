@@ -1,0 +1,42 @@
+ProductID,ProductName,Category,SubCategory,UnitCost,ListPrice
+P1000,Smartphone A15,Electronics,Smartphones,9500,13500
+P1001,Smartphone X30,Electronics,Smartphones,15000,21000
+P1002,Smartphone Lite 12,Electronics,Smartphones,5200,7600
+P1003,Smartphone Pro Max,Electronics,Smartphones,22000,30000
+P1004,Laptop Essential 14,Electronics,Laptops,16500,22500
+P1005,Laptop Pro 15,Electronics,Laptops,28000,37000
+P1006,Gaming Laptop GX,Electronics,Laptops,36000,48000
+P1007,Ultrabook Air 13,Electronics,Laptops,24000,32000
+P1008,Wireless Earbuds E2,Electronics,Audio,700,1250
+P1009,Bluetooth Speaker S5,Electronics,Audio,900,1600
+P1010,Over-Ear Headphones H9,Electronics,Audio,1400,2400
+P1011,Soundbar SB200,Electronics,Audio,3200,5200
+P1012,USB-C Charger 65W,Electronics,Accessories,350,650
+P1013,Phone Case Universal,Electronics,Accessories,120,280
+P1014,Screen Protector Pack,Electronics,Accessories,60,150
+P1015,Power Bank 20000mAh,Electronics,Accessories,550,1000
+P1016,Wireless Mouse M3,Electronics,Accessories,250,480
+P1017,Air Fryer 5L,Home Appliances,Kitchen,2400,3900
+P1018,Blender Pro 800W,Home Appliances,Kitchen,850,1500
+P1019,Coffee Maker CM100,Home Appliances,Kitchen,1600,2700
+P1020,Microwave 25L,Home Appliances,Kitchen,2900,4400
+P1021,Electric Kettle 1.7L,Home Appliances,Kitchen,450,800
+P1022,Washing Machine 8kg,Home Appliances,Large Appliances,9500,13500
+P1023,Refrigerator 350L,Home Appliances,Large Appliances,16000,22000
+P1024,Dishwasher 12-Place,Home Appliances,Large Appliances,13000,18500
+P1025,Air Conditioner 1.5HP,Home Appliances,Large Appliances,14000,19500
+P1026,Vacuum Cleaner V8,Home Appliances,Home Care,2100,3400
+P1027,Steam Iron SI40,Home Appliances,Home Care,600,1050
+P1028,Water Purifier 6-Stage,Home Appliances,Home Care,2800,4300
+P1029,Sofa 3-Seater,Furniture,Living Room,9500,14500
+P1030,Coffee Table CT1,Furniture,Living Room,1800,2900
+P1031,TV Stand TS50,Furniture,Living Room,2200,3500
+P1032,Bookshelf B4,Furniture,Living Room,1500,2500
+P1033,Office Chair OC200,Furniture,Office,2800,4600
+P1034,Standing Desk SD140,Furniture,Office,6500,9800
+P1035,Desk Lamp DL5,Furniture,Office,350,650
+P1036,Filing Cabinet FC2,Furniture,Office,1900,3000
+P1037,Queen Bed Frame,Furniture,Bedroom,7500,11500
+P1038,Wardrobe 3-Door,Furniture,Bedroom,8900,13500
+P1039,Nightstand N1,Furniture,Bedroom,900,1500
+P1040,Mattress Orthopedic,Furniture,Bedroom,5200,8200

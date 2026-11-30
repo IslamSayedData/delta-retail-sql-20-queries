@@ -1,0 +1,301 @@
+CustomerID,CustomerName,City,Governorate,Segment,JoinDate
+C0001,Ahmed Nasser,Mansoura,Dakahlia,Consumer,2020-12-04
+C0002,Samir Hamza,Tanta,Gharbia,Consumer,2022-01-01
+C0003,Hossam Zaki,Cairo,Cairo,Corporate,2023-04-23
+C0004,Huda Badawy,Mansoura,Dakahlia,Consumer,2023-05-26
+C0005,Asmaa Abdelrahman,Suez,Suez,Corporate,2021-05-05
+C0006,Asmaa Elsayed,Cairo,Cairo,Consumer,2022-02-12
+C0007,Dina Nasser,Port Said,Port Said,Home Office,2024-08-18
+C0008,Nadia Shawky,Cairo,Cairo,Consumer,2021-11-20
+C0009,Hany Osman,Suez,Suez,Consumer,2019-01-22
+C0010,Karim Ali,Cairo,Cairo,Home Office,2019-07-09
+C0011,Ibrahim Moussa,Alexandria,Alexandria,Consumer,2021-04-22
+C0012,Nadia Ali,Cairo,Cairo,Corporate,2020-09-24
+C0013,Fatma Shawky,Cairo,Cairo,Consumer,2024-12-18
+C0014,Amr Ibrahim,Cairo,Cairo,Consumer,2019-06-13
+C0015,Tarek Osman,Cairo,Cairo,Home Office,2021-04-21
+C0016,Samir Rizk,Alexandria,Alexandria,Consumer,2020-04-24
+C0017,Youssef Osman,Alexandria,Alexandria,Consumer,2023-07-12
+C0018,Omar Zaki,Cairo,Cairo,Consumer,2019-02-05
+C0019,Islam Badawy,Mansoura,Dakahlia,Corporate,2022-07-20
+C0020,Aya Nasser,Minya,Minya,Home Office,2019-11-24
+C0021,Samir Hamza,Cairo,Cairo,Corporate,2024-06-04
+C0022,Khaled Rizk,Cairo,Cairo,Consumer,2024-12-09
+C0023,Asmaa Abdelrahman,Minya,Minya,Consumer,2019-11-10
+C0024,Aya Gaber,Port Said,Port Said,Consumer,2021-03-18
+C0025,Nadia Zaki,Zagazig,Sharqia,Home Office,2023-06-16
+C0026,Nadia Moussa,Cairo,Cairo,Home Office,2021-04-02
+C0027,Mona Ali,Cairo,Cairo,Consumer,2022-02-25
+C0028,Omar Sayed,Alexandria,Alexandria,Corporate,2023-03-09
+C0029,Dina Badawy,Alexandria,Alexandria,Home Office,2023-12-23
+C0030,Karim Shawky,Cairo,Cairo,Home Office,2024-06-15
+C0031,Fatma Mahmoud,Hurghada,Red Sea,Consumer,2019-06-01
+C0032,Hossam Osman,Alexandria,Alexandria,Consumer,2019-12-21
+C0033,Mahmoud Ibrahim,Cairo,Cairo,Home Office,2019-09-08
+C0034,Nour Fathy,Cairo,Cairo,Consumer,2024-10-19
+C0035,Islam Tawfik,Alexandria,Alexandria,Home Office,2020-02-04
+C0036,Hany Badawy,Tanta,Gharbia,Consumer,2024-01-22
+C0037,Salma Mahmoud,Tanta,Gharbia,Consumer,2024-06-26
+C0038,Hossam Fathy,Suez,Suez,Consumer,2022-03-14
+C0039,Fatma Kamal,Cairo,Cairo,Home Office,2019-08-26
+C0040,Huda Mahmoud,Suez,Suez,Consumer,2023-01-03
+C0041,Adel Kamal,Hurghada,Red Sea,Consumer,2022-08-07
+C0042,Samir Ibrahim,Suez,Suez,Consumer,2019-07-09
+C0043,Islam Rizk,Hurghada,Red Sea,Consumer,2024-12-26
+C0044,Eman Tawfik,Alexandria,Alexandria,Consumer,2021-04-02
+C0045,Huda Ibrahim,Alexandria,Alexandria,Corporate,2019-01-19
+C0046,Nadia Zaki,Alexandria,Alexandria,Consumer,2023-02-28
+C0047,Dina Ali,Cairo,Cairo,Corporate,2020-07-04
+C0048,Mona Kamal,Zagazig,Sharqia,Corporate,2019-10-03
+C0049,Mona Osman,Giza,Giza,Consumer,2021-04-22
+C0050,Hossam Nasser,Assiut,Assiut,Consumer,2024-11-10
+C0051,Nadia Ali,Alexandria,Alexandria,Consumer,2023-10-04
+C0052,Tarek Zaki,Cairo,Cairo,Consumer,2021-02-08
+C0053,Khaled Rizk,Giza,Giza,Home Office,2024-05-20
+C0054,Islam Zaki,Minya,Minya,Consumer,2023-05-22
+C0055,Samir Sayed,Cairo,Cairo,Consumer,2019-12-18
+C0056,Karim Gaber,Cairo,Cairo,Consumer,2021-04-22
+C0057,Youssef Zaki,Mansoura,Dakahlia,Consumer,2019-02-21
+C0058,Youssef Ibrahim,Giza,Giza,Consumer,2020-11-09
+C0059,Fatma Hamza,Cairo,Cairo,Corporate,2023-01-04
+C0060,Samir Sayed,Cairo,Cairo,Consumer,2021-10-18
+C0061,Omar Ibrahim,Cairo,Cairo,Consumer,2019-06-07
+C0062,Rana Mahmoud,Tanta,Gharbia,Consumer,2023-07-20
+C0063,Nadia Kamal,Assiut,Assiut,Home Office,2020-07-01
+C0064,Nadia Elsayed,Cairo,Cairo,Corporate,2022-11-28
+C0065,Hossam Nasser,Assiut,Assiut,Consumer,2024-02-13
+C0066,Adel Tawfik,Suez,Suez,Consumer,2022-06-10
+C0067,Adel Kamal,Port Said,Port Said,Consumer,2024-04-13
+C0068,Adel Ali,Giza,Giza,Home Office,2021-06-21
+C0069,Rana Hamza,Alexandria,Alexandria,Consumer,2019-02-09
+C0070,Youssef Ibrahim,Cairo,Cairo,Consumer,2022-06-24
+C0071,Mariam Gaber,Ismailia,Ismailia,Home Office,2019-07-19
+C0072,Mohamed Badawy,Cairo,Cairo,Consumer,2023-11-24
+C0073,Heba Fathy,Zagazig,Sharqia,Consumer,2019-11-11
+C0074,Rana Mahmoud,Mansoura,Dakahlia,Corporate,2021-09-10
+C0075,Amr Shawky,Tanta,Gharbia,Corporate,2023-03-07
+C0076,Sara Abdelrahman,Giza,Giza,Corporate,2021-07-18
+C0077,Karim Farouk,Port Said,Port Said,Consumer,2023-10-21
+C0078,Fatma Rizk,Giza,Giza,Corporate,2023-08-26
+C0079,Islam Abdelrahman,Hurghada,Red Sea,Corporate,2021-09-22
+C0080,Amr Ali,Mansoura,Dakahlia,Home Office,2020-11-10
+C0081,Tarek Sayed,Cairo,Cairo,Consumer,2020-08-20
+C0082,Mahmoud Rizk,Port Said,Port Said,Consumer,2024-10-07
+C0083,Sara Tawfik,Assiut,Assiut,Consumer,2020-11-23
+C0084,Asmaa Mahmoud,Cairo,Cairo,Corporate,2020-03-26
+C0085,Aya Rizk,Zagazig,Sharqia,Consumer,2020-02-15
+C0086,Fatma Zaki,Cairo,Cairo,Home Office,2023-06-25
+C0087,Dina Zaki,Hurghada,Red Sea,Consumer,2023-08-06
+C0088,Nour Rizk,Assiut,Assiut,Consumer,2020-11-09
+C0089,Aya Tawfik,Luxor,Luxor,Corporate,2021-08-03
+C0090,Hossam Nasser,Assiut,Assiut,Consumer,2023-02-05
+C0091,Sara Sayed,Cairo,Cairo,Corporate,2019-07-14
+C0092,Fatma Badawy,Giza,Giza,Consumer,2022-07-25
+C0093,Eman Hassan,Alexandria,Alexandria,Home Office,2023-07-16
+C0094,Hany Farouk,Cairo,Cairo,Corporate,2022-09-24
+C0095,Islam Gaber,Assiut,Assiut,Home Office,2022-04-09
+C0096,Ahmed Shawky,Giza,Giza,Consumer,2024-07-24
+C0097,Fatma Sayed,Cairo,Cairo,Home Office,2023-01-13
+C0098,Rana Hassan,Mansoura,Dakahlia,Consumer,2022-03-28
+C0099,Mohamed Nasser,Alexandria,Alexandria,Consumer,2020-08-11
+C0100,Samir Shawky,Giza,Giza,Consumer,2022-05-27
+C0101,Ahmed Hamza,Cairo,Cairo,Consumer,2021-04-21
+C0102,Salma Ibrahim,Cairo,Cairo,Corporate,2020-04-27
+C0103,Omar Kamal,Cairo,Cairo,Consumer,2024-02-19
+C0104,Fatma Nasser,Zagazig,Sharqia,Corporate,2020-10-20
+C0105,Eman Mahmoud,Zagazig,Sharqia,Corporate,2020-05-04
+C0106,Nadia Farouk,Alexandria,Alexandria,Corporate,2022-07-23
+C0107,Mona Kamal,Cairo,Cairo,Consumer,2021-11-20
+C0108,Islam Osman,Ismailia,Ismailia,Corporate,2021-09-14
+C0109,Mahmoud Zaki,Tanta,Gharbia,Corporate,2019-07-27
+C0110,Mariam Moussa,Alexandria,Alexandria,Corporate,2022-12-05
+C0111,Heba Zaki,Giza,Giza,Home Office,2021-10-26
+C0112,Asmaa Tawfik,Hurghada,Red Sea,Consumer,2024-10-09
+C0113,Hossam Ali,Giza,Giza,Consumer,2022-04-25
+C0114,Dina Shawky,Alexandria,Alexandria,Consumer,2022-06-06
+C0115,Hany Nasser,Alexandria,Alexandria,Consumer,2023-12-09
+C0116,Aya Fathy,Alexandria,Alexandria,Consumer,2024-07-16
+C0117,Hossam Tawfik,Alexandria,Alexandria,Corporate,2022-08-26
+C0118,Karim Kamal,Cairo,Cairo,Consumer,2020-05-22
+C0119,Nour Hamza,Alexandria,Alexandria,Consumer,2022-12-18
+C0120,Eman Rizk,Giza,Giza,Consumer,2021-04-04
+C0121,Amr Mahmoud,Assiut,Assiut,Corporate,2024-03-07
+C0122,Nour Nasser,Cairo,Cairo,Corporate,2023-10-10
+C0123,Ibrahim Fathy,Minya,Minya,Consumer,2021-03-10
+C0124,Huda Sayed,Cairo,Cairo,Consumer,2019-09-10
+C0125,Omar Tawfik,Tanta,Gharbia,Consumer,2019-10-10
+C0126,Fatma Elsayed,Alexandria,Alexandria,Consumer,2019-05-28
+C0127,Ibrahim Ali,Alexandria,Alexandria,Consumer,2019-10-21
+C0128,Omar Sayed,Tanta,Gharbia,Home Office,2021-02-08
+C0129,Asmaa Badawy,Cairo,Cairo,Corporate,2023-04-25
+C0130,Fatma Rizk,Alexandria,Alexandria,Consumer,2023-07-10
+C0131,Mohamed Gaber,Alexandria,Alexandria,Home Office,2019-04-21
+C0132,Rana Ali,Cairo,Cairo,Consumer,2020-09-03
+C0133,Mariam Rizk,Cairo,Cairo,Corporate,2022-05-02
+C0134,Eman Farouk,Cairo,Cairo,Corporate,2022-02-22
+C0135,Youssef Osman,Cairo,Cairo,Corporate,2020-07-04
+C0136,Salma Sayed,Alexandria,Alexandria,Home Office,2020-02-02
+C0137,Karim Gaber,Cairo,Cairo,Corporate,2023-05-15
+C0138,Eman Farouk,Cairo,Cairo,Corporate,2021-09-18
+C0139,Mahmoud Gaber,Alexandria,Alexandria,Consumer,2022-12-11
+C0140,Ahmed Ali,Mansoura,Dakahlia,Consumer,2024-10-19
+C0141,Asmaa Nasser,Zagazig,Sharqia,Corporate,2020-08-17
+C0142,Nadia Nasser,Tanta,Gharbia,Consumer,2023-07-21
+C0143,Mahmoud Tawfik,Ismailia,Ismailia,Consumer,2021-06-22
+C0144,Khaled Elsayed,Cairo,Cairo,Consumer,2022-05-22
+C0145,Ibrahim Hamza,Zagazig,Sharqia,Consumer,2019-06-09
+C0146,Asmaa Shawky,Giza,Giza,Home Office,2019-11-28
+C0147,Mariam Ibrahim,Alexandria,Alexandria,Consumer,2021-10-25
+C0148,Fatma Ibrahim,Alexandria,Alexandria,Consumer,2023-03-10
+C0149,Eman Tawfik,Giza,Giza,Consumer,2024-10-26
+C0150,Khaled Farouk,Cairo,Cairo,Corporate,2023-07-03
+C0151,Ibrahim Mahmoud,Cairo,Cairo,Consumer,2019-11-27
+C0152,Nadia Farouk,Cairo,Cairo,Consumer,2021-07-27
+C0153,Nour Kamal,Alexandria,Alexandria,Consumer,2020-07-07
+C0154,Aya Sayed,Hurghada,Red Sea,Home Office,2021-07-11
+C0155,Aya Nasser,Zagazig,Sharqia,Home Office,2021-12-10
+C0156,Mona Tawfik,Port Said,Port Said,Home Office,2022-09-16
+C0157,Huda Hamza,Giza,Giza,Consumer,2021-04-23
+C0158,Sara Kamal,Cairo,Cairo,Home Office,2022-01-11
+C0159,Eman Shawky,Assiut,Assiut,Consumer,2024-11-05
+C0160,Mohamed Sayed,Alexandria,Alexandria,Consumer,2023-06-28
+C0161,Adel Rizk,Cairo,Cairo,Consumer,2022-01-24
+C0162,Adel Sayed,Cairo,Cairo,Consumer,2021-06-20
+C0163,Salma Ali,Tanta,Gharbia,Home Office,2024-09-13
+C0164,Salma Tawfik,Zagazig,Sharqia,Home Office,2019-10-03
+C0165,Rana Farouk,Cairo,Cairo,Home Office,2024-02-14
+C0166,Asmaa Mahmoud,Minya,Minya,Consumer,2024-05-01
+C0167,Islam Ibrahim,Cairo,Cairo,Consumer,2021-07-05
+C0168,Mariam Osman,Cairo,Cairo,Corporate,2020-03-06
+C0169,Adel Shawky,Cairo,Cairo,Corporate,2020-08-19
+C0170,Fatma Nasser,Cairo,Cairo,Consumer,2024-01-26
+C0171,Karim Hamza,Alexandria,Alexandria,Consumer,2022-06-19
+C0172,Mariam Nasser,Cairo,Cairo,Consumer,2021-04-13
+C0173,Mostafa Kamal,Port Said,Port Said,Consumer,2021-10-10
+C0174,Karim Hassan,Minya,Minya,Home Office,2024-07-09
+C0175,Adel Ibrahim,Cairo,Cairo,Home Office,2024-08-27
+C0176,Karim Kamal,Hurghada,Red Sea,Corporate,2021-04-21
+C0177,Youssef Sayed,Cairo,Cairo,Corporate,2024-11-02
+C0178,Fatma Ibrahim,Giza,Giza,Corporate,2024-03-03
+C0179,Amr Badawy,Hurghada,Red Sea,Consumer,2020-09-12
+C0180,Nadia Nasser,Alexandria,Alexandria,Home Office,2021-08-26
+C0181,Adel Elsayed,Cairo,Cairo,Home Office,2022-02-05
+C0182,Hossam Shawky,Luxor,Luxor,Home Office,2023-06-03
+C0183,Ahmed Nasser,Ismailia,Ismailia,Consumer,2022-06-22
+C0184,Youssef Osman,Assiut,Assiut,Consumer,2024-06-04
+C0185,Nour Hassan,Tanta,Gharbia,Corporate,2023-06-20
+C0186,Mahmoud Rizk,Cairo,Cairo,Home Office,2021-11-14
+C0187,Mohamed Ibrahim,Cairo,Cairo,Consumer,2022-02-04
+C0188,Huda Sayed,Cairo,Cairo,Consumer,2021-11-24
+C0189,Huda Badawy,Tanta,Gharbia,Corporate,2024-03-14
+C0190,Ibrahim Tawfik,Tanta,Gharbia,Corporate,2021-01-23
+C0191,Fatma Rizk,Giza,Giza,Home Office,2021-02-22
+C0192,Samir Moussa,Giza,Giza,Consumer,2021-04-04
+C0193,Ibrahim Rizk,Zagazig,Sharqia,Consumer,2020-11-21
+C0194,Ahmed Ibrahim,Mansoura,Dakahlia,Corporate,2020-03-26
+C0195,Mahmoud Hamza,Alexandria,Alexandria,Consumer,2020-04-11
+C0196,Islam Gaber,Luxor,Luxor,Consumer,2020-03-18
+C0197,Khaled Mahmoud,Cairo,Cairo,Corporate,2019-03-01
+C0198,Islam Kamal,Giza,Giza,Corporate,2019-03-09
+C0199,Heba Badawy,Cairo,Cairo,Consumer,2024-02-16
+C0200,Hany Zaki,Alexandria,Alexandria,Corporate,2022-09-08
+C0201,Mohamed Zaki,Zagazig,Sharqia,Consumer,2024-01-02
+C0202,Adel Shawky,Minya,Minya,Consumer,2019-08-23
+C0203,Mahmoud Ali,Hurghada,Red Sea,Consumer,2020-02-05
+C0204,Salma Osman,Cairo,Cairo,Consumer,2021-07-20
+C0205,Fatma Zaki,Alexandria,Alexandria,Corporate,2019-12-04
+C0206,Salma Hamza,Port Said,Port Said,Corporate,2020-07-15
+C0207,Mariam Elsayed,Suez,Suez,Home Office,2022-07-24
+C0208,Mariam Elsayed,Cairo,Cairo,Corporate,2021-03-22
+C0209,Mahmoud Ali,Hurghada,Red Sea,Home Office,2019-07-04
+C0210,Hany Sayed,Assiut,Assiut,Corporate,2023-09-18
+C0211,Mostafa Badawy,Giza,Giza,Consumer,2024-07-28
+C0212,Mohamed Farouk,Hurghada,Red Sea,Corporate,2021-02-19
+C0213,Omar Tawfik,Alexandria,Alexandria,Consumer,2019-06-28
+C0214,Mostafa Nasser,Alexandria,Alexandria,Corporate,2022-09-25
+C0215,Dina Hamza,Ismailia,Ismailia,Consumer,2024-12-09
+C0216,Youssef Farouk,Cairo,Cairo,Home Office,2021-01-06
+C0217,Mona Shawky,Suez,Suez,Consumer,2024-11-01
+C0218,Aya Fathy,Cairo,Cairo,Consumer,2022-06-06
+C0219,Heba Elsayed,Giza,Giza,Corporate,2023-10-03
+C0220,Omar Abdelrahman,Suez,Suez,Corporate,2019-11-03
+C0221,Rana Badawy,Cairo,Cairo,Consumer,2022-07-09
+C0222,Aya Mahmoud,Cairo,Cairo,Consumer,2019-05-22
+C0223,Nour Zaki,Tanta,Gharbia,Corporate,2019-04-13
+C0224,Mohamed Hassan,Minya,Minya,Consumer,2020-03-25
+C0225,Amr Mahmoud,Cairo,Cairo,Consumer,2024-07-06
+C0226,Huda Kamal,Cairo,Cairo,Consumer,2024-06-03
+C0227,Heba Ibrahim,Giza,Giza,Consumer,2022-02-28
+C0228,Mariam Osman,Giza,Giza,Consumer,2024-07-10
+C0229,Ahmed Elsayed,Cairo,Cairo,Consumer,2023-08-27
+C0230,Hany Ali,Tanta,Gharbia,Consumer,2019-04-14
+C0231,Aya Ali,Alexandria,Alexandria,Consumer,2021-12-11
+C0232,Asmaa Abdelrahman,Cairo,Cairo,Consumer,2024-02-17
+C0233,Samir Moussa,Alexandria,Alexandria,Consumer,2024-03-08
+C0234,Youssef Fathy,Cairo,Cairo,Consumer,2020-11-03
+C0235,Asmaa Tawfik,Cairo,Cairo,Consumer,2023-10-15
+C0236,Samir Osman,Tanta,Gharbia,Corporate,2023-06-28
+C0237,Amr Sayed,Minya,Minya,Consumer,2022-08-21
+C0238,Youssef Osman,Giza,Giza,Consumer,2023-02-10
+C0239,Mohamed Ibrahim,Alexandria,Alexandria,Consumer,2021-02-21
+C0240,Adel Ali,Suez,Suez,Corporate,2023-07-15
+C0241,Islam Ibrahim,Alexandria,Alexandria,Consumer,2023-11-07
+C0242,Nour Zaki,Giza,Giza,Consumer,2019-08-04
+C0243,Ibrahim Elsayed,Ismailia,Ismailia,Home Office,2019-09-21
+C0244,Hossam Rizk,Cairo,Cairo,Home Office,2023-09-20
+C0245,Hany Farouk,Cairo,Cairo,Consumer,2021-11-20
+C0246,Salma Elsayed,Cairo,Cairo,Consumer,2019-09-22
+C0247,Youssef Gaber,Giza,Giza,Home Office,2021-02-19
+C0248,Nadia Moussa,Tanta,Gharbia,Consumer,2024-12-22
+C0249,Dina Ali,Giza,Giza,Consumer,2022-11-26
+C0250,Omar Zaki,Giza,Giza,Consumer,2024-07-17
+C0251,Hany Farouk,Giza,Giza,Consumer,2020-06-25
+C0252,Hossam Sayed,Alexandria,Alexandria,Consumer,2021-02-17
+C0253,Ibrahim Zaki,Luxor,Luxor,Consumer,2021-10-05
+C0254,Omar Abdelrahman,Mansoura,Dakahlia,Consumer,2024-10-26
+C0255,Heba Rizk,Hurghada,Red Sea,Consumer,2021-11-24
+C0256,Fatma Gaber,Cairo,Cairo,Consumer,2024-08-08
+C0257,Karim Tawfik,Alexandria,Alexandria,Home Office,2020-06-22
+C0258,Fatma Rizk,Zagazig,Sharqia,Corporate,2022-09-17
+C0259,Khaled Fathy,Giza,Giza,Home Office,2020-05-02
+C0260,Adel Moussa,Mansoura,Dakahlia,Corporate,2019-12-28
+C0261,Mostafa Farouk,Alexandria,Alexandria,Consumer,2020-05-15
+C0262,Omar Badawy,Hurghada,Red Sea,Consumer,2020-08-12
+C0263,Mariam Ibrahim,Zagazig,Sharqia,Consumer,2021-04-13
+C0264,Hany Kamal,Minya,Minya,Consumer,2019-12-21
+C0265,Omar Sayed,Giza,Giza,Consumer,2022-12-27
+C0266,Eman Tawfik,Cairo,Cairo,Consumer,2019-02-01
+C0267,Ibrahim Sayed,Cairo,Cairo,Consumer,2024-10-17
+C0268,Asmaa Farouk,Giza,Giza,Consumer,2019-01-08
+C0269,Islam Gaber,Giza,Giza,Consumer,2019-08-20
+C0270,Salma Zaki,Alexandria,Alexandria,Corporate,2024-03-10
+C0271,Dina Moussa,Giza,Giza,Consumer,2022-03-22
+C0272,Aya Moussa,Tanta,Gharbia,Consumer,2023-09-17
+C0273,Aya Hamza,Ismailia,Ismailia,Consumer,2022-01-21
+C0274,Hany Nasser,Giza,Giza,Corporate,2021-02-12
+C0275,Rana Mahmoud,Cairo,Cairo,Corporate,2024-06-05
+C0276,Huda Elsayed,Cairo,Cairo,Home Office,2020-11-15
+C0277,Nour Abdelrahman,Minya,Minya,Home Office,2019-12-25
+C0278,Mohamed Farouk,Zagazig,Sharqia,Consumer,2020-01-11
+C0279,Aya Shawky,Zagazig,Sharqia,Home Office,2023-08-09
+C0280,Salma Fathy,Cairo,Cairo,Consumer,2019-11-11
+C0281,Islam Moussa,Cairo,Cairo,Consumer,2022-12-15
+C0282,Sara Elsayed,Hurghada,Red Sea,Home Office,2022-12-16
+C0283,Islam Zaki,Giza,Giza,Consumer,2019-12-14
+C0284,Dina Abdelrahman,Cairo,Cairo,Consumer,2021-02-03
+C0285,Karim Farouk,Giza,Giza,Consumer,2024-07-06
+C0286,Hany Rizk,Tanta,Gharbia,Consumer,2021-10-14
+C0287,Islam Ibrahim,Cairo,Cairo,Consumer,2024-07-12
+C0288,Heba Abdelrahman,Alexandria,Alexandria,Home Office,2020-10-22
+C0289,Mohamed Sayed,Ismailia,Ismailia,Consumer,2024-06-12
+C0290,Mona Ibrahim,Giza,Giza,Corporate,2024-08-12
+C0291,Asmaa Ali,Giza,Giza,Corporate,2023-06-13
+C0292,Youssef Kamal,Giza,Giza,Home Office,2019-12-06
+C0293,Sara Hamza,Alexandria,Alexandria,Consumer,2021-12-15
+C0294,Dina Farouk,Cairo,Cairo,Corporate,2022-04-04
+C0295,Mahmoud Rizk,Cairo,Cairo,Consumer,2024-08-03
+C0296,Adel Elsayed,Ismailia,Ismailia,Corporate,2024-02-18
+C0297,Samir Farouk,Alexandria,Alexandria,Home Office,2024-12-23
+C0298,Islam Moussa,Mansoura,Dakahlia,Consumer,2019-04-26
+C0299,Islam Tawfik,Cairo,Cairo,Consumer,2023-10-12
+C0300,Huda Sayed,Alexandria,Alexandria,Corporate,2019-02-10
